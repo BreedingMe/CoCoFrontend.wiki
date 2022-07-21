@@ -3,7 +3,7 @@
 
 ### 피드백 반영사항
 * [Optional 사용](https://github.com/BreedingMe/CoCoFrontend/wiki/Optional-%EC%82%AC%EC%9A%A9)
-* [로깅 적용]()
+* [로깅 적용](https://github.com/BreedingMe/CoCoFrontend/wiki/%EB%A1%9C%EA%B9%85-%EC%A0%81%EC%9A%A9)
 * [예외 처리]()
 * [@Setter 사용하지 않기]()
 
