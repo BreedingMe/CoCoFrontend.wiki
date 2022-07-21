@@ -2,7 +2,7 @@
 * [프로젝트 기능 축소](https://github.com/BreedingMe/CoCoFrontend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EC%B6%95%EC%86%8C)
 
 ### 피드백 반영사항
-* [Optional 사용]()
+* [Optional 사용](https://github.com/BreedingMe/CoCoFrontend/wiki/Optional-%EC%82%AC%EC%9A%A9)
 * [로깅 적용]()
 * [예외 처리]()
 * [@Setter 사용하지 않기]()
