@@ -1,4 +1,4 @@
-주제
+[[주제
 ---
 IT 프로젝트 구인 플랫폼
 
@@ -34,3 +34,4 @@ Python/ Flask Framework로 작성된 프로젝트를 Spring/ Spring Boot로 변�
 게시글 작성<br>게시글 내용(상세) 획득<br>게시글 목록 획득<br>‘모집 중’ 상태인 게시글 목록 획득<br>게시글 수정<br>게시글 삭제<br>로그인<br>로그아웃<br>회원 가입<br>Spring Security 인증<br>JWT 사용<br>(관리자) 모든 게시글 삭제<br>(관리자) 모든 댓글 삭제<br>로깅 구현|<br>회원 정보 획득<br>회원 정보(프로필) 수정<br>댓글 작성<br>댓글 목록 획득<br>댓글 삭제<br>댓글 수정<br>S3 이미지 연동<br>로깅 구현|<br>북마크 저장<br>북마크 목록 획득<br>북마크 삭제<br>회원 탈퇴<br>쪽지 보내기<br>쪽지 내용 획득<br>쪽지 목록 획득<br>쪽지 삭제<br>게시글 조회수<br>로깅 구현
 
 
+https://github.com/BreedingMe/CoCoBackend/wiki
